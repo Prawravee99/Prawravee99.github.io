@@ -1,0 +1,12 @@
+{
+  "name": "accountant-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for accountant",
+  "scripts": {
+    "build": "echo 'Build completed - static files ready'",
+    "dev": "echo 'Development server started'"
+  },
+  "keywords": ["portfolio", "accountant", "resume"],
+  "author": "Prawravee",
+  "license": "MIT"
+}
